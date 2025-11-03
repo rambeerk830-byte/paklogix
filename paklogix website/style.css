@@ -1,0 +1,264 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6faff;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+.buttons button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login {
+  background: transparent;
+  color: #007bff;
+}
+
+.signup {
+  background: #007bff;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  background: linear-gradient(90deg, #ffffff 50%, #e8f1ff 100%);
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.cta {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background-color: #005fcc;
+}
+
+.courier-logos {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.courier-logos img {
+  width: 80px;
+  background: white;
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Hero Image */
+.hero-image img {
+  width: 450px;
+  border-radius: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #007bff;
+  color: white;
+  padding: 20px 0;
+  margin-top: 60px;
+}
+.btn {
+  display: inline-block;
+  background-color: #003366;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0055cc;
+}
+/* --- Seller Portal Page --- */
+.portal {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #ffffff, #e6f0ff);
+  color: #003366;
+  min-height: 80vh;
+}
+
+.portal h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.portal p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.portal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.portal-buttons button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.portal-buttons button:hover {
+  background-color: #0055cc;
+}
+/* Partners Section */
+.partners {
+  background-color: #003366;
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.partners h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.logos-slider {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.logos-slide {
+  display: inline-flex;
+  animation: slide 20s linear infinite;
+}
+
+.logos-slide img {
+  height: 60px;
+  margin: 0 40px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+
+.logos-slide img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+/* Founder Section */
+.founder {
+  background-color: #f9fbff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.founder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.founder-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #003366;
+  box-shadow: 0 0 10px rgba(0, 51, 102, 0.3);
+}
+
+.founder-text h2 {
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+.founder-text h4 {
+  color: #0055cc;
+  margin-bottom: 15px;
+}
+
+.founder-text p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}

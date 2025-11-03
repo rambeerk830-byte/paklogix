@@ -1,0 +1,253 @@
+/* General Layout */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f8fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* Sections */
+.page {
+  display: none;
+  padding: 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Dashboard Cards */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  flex: 1;
+  min-width: 180px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+/* Date Filter */
+.date-filter {
+  margin-top: 25px;
+}
+
+.date-filter input {
+  padding: 5px;
+}
+
+/* Booking Section */
+#booking h2 {
+  margin-bottom: 15px;
+}
+
+#newShipmentBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#newShipmentBtn:hover {
+  opacity: 0.9;
+}
+
+#shipmentFormContainer {
+  margin-top: 20px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#shipmentForm label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#shipmentForm input,
+#shipmentForm select,
+#shipmentForm textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#shipmentForm button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#shipmentForm button:hover {
+  opacity: 0.9;
+}
+
+/* Shipments Table */
+#shipmentList {
+  margin-top: 25px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+#shipmentList table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#shipmentList th, #shipmentList td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+#shipmentList th {
+  background-color: #f1f5f9;
+  color: #007bff;
+}
+
+/* Profile Section */
+.profile-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  width: 100%;
+  max-width: 400px;
+}
+
+.profile-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.profile-container input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#changePasswordBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#changePasswordBtn:hover {
+  opacity: 0.9;
+}
+.change-password-box {
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.change-password-box h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.change-password-box label {
+  display: block;
+  margin-top: 10px;
+}
+
+.change-password-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.change-password-box button {
+  margin-top: 15px;
+  background-color: #003366;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.change-password-box button:hover {
+  background-color: #0055cc;
+}
+.logout {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.logout:hover {
+  background-color: #ff3333;
+}

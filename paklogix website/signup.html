@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PakLogix Seller Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Seller Sign Up - PakLogix</h2>
+
+    <form id="signupForm">
+      <!-- STEP 1 -->
+      <div class="step active" id="step1">
+        <h3>Step 1: Basic Information</h3>
+        <label>Brand Name</label>
+        <input type="text" id="brandName" required>
+
+        <label>Owner/Person Name</label>
+        <input type="text" id="ownerName" required>
+
+        <label>Contact Number (+92 Format)</label>
+        <input type="tel" id="contact" placeholder="+92XXXXXXXXXX" pattern="^\+92\d{10}$" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Pickup Address</label>
+        <input type="text" id="pickupAddress" required>
+
+        <label>CNIC (Format: 00000-0000000-0)</label>
+        <input type="text" id="cnic" placeholder="00000-0000000-0" pattern="^\d{5}-\d{7}-\d{1}$" required>
+        <p class="note">Please upload CNIC & Logo images to proceed.</p>
+
+        <label>CNIC Picture</label>
+        <input type="file" id="cnicImage" accept="image/*" required>
+
+        <label>Brand Logo</label>
+        <input type="file" id="logoImage" accept="image/*" required>
+
+        <button type="button" onclick="nextStep(2)">Next</button>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step" id="step2">
+        <h3>Step 2: Bank / Wallet Details</h3>
+
+        <label>Search Bank or Wallet</label>
+        <input type="text" id="searchBank" placeholder="Search Bank or Wallet..." onkeyup="filterBanks()">
+
+        <label>Select Bank or Wallet</label>
+        <select id="bankName" required size="6">
+          <!-- Banks (30) -->
+          <option>Habib Bank Limited (HBL)</option>
+          <option>United Bank Limited (UBL)</option>
+          <option>MCB Bank Limited</option>
+          <option>Allied Bank Limited</option>
+          <option>Bank Alfalah</option>
+          <option>Faysal Bank</option>
+          <option>Standard Chartered Bank</option>
+          <option>JS Bank</option>
+          <option>BankIslami</option>
+          <option>Askari Bank</option>
+          <option>Summit Bank</option>
+          <option>Silk Bank</option>
+          <option>Al Baraka Bank</option>
+          <option>Dubai Islamic Bank</option>
+          <option>Bank Al Habib</option>
+          <option>National Bank of Pakistan</option>
+          <option>Soneri Bank</option>
+          <option>SME Bank</option>
+          <option>First Women Bank</option>
+          <option>Bank of Punjab</option>
+          <option>Khushhali Microfinance Bank</option>
+          <option>Zarai Taraqiati Bank</option>
+          <option>JS Microfinance Bank</option>
+          <option>Habib Metropolitan Bank</option>
+          <option>Apna Microfinance Bank</option>
+          <option>NBP Digital</option>
+          <option>Finja Bank</option>
+          <option>NRSP Microfinance Bank</option>
+          <option>Mobilink Microfinance Bank</option>
+          <option>Bank One</option>
+
+          <!-- Wallets (20) -->
+          <option>Easypaisa</option>
+          <option>JazzCash</option>
+          <option>NayaPay</option>
+          <option>SadaPay</option>
+          <option>UPaisa</option>
+          <option>PayMax</option>
+          <option>PayFast</option>
+          <option>QPay</option>
+          <option>PayPak</option>
+          <option>Finja Wallet</option>
+          <option>Careem Pay</option>
+          <option>Keenu Wallet</option>
+          <option>HBL Konnect</option>
+          <option>UBL Omni</option>
+          <option>UBL Digital Wallet</option>
+          <option>Alfa Wallet</option>
+          <option>Faysal Digibank</option>
+          <option>SC Mobile</option>
+          <option>BankIslami Wallet</option>
+          <option>NBP Asaan Wallet</option>
+        </select>
+
+        <label>Account Title</label>
+        <input type="text" id="accountTitle" required>
+
+        <label>Account Number</label>
+        <input type="text" id="accountNumber" required>
+
+        <label>IBAN</label>
+        <input type="text" id="iban" placeholder="PK00XXXX..." required>
+
+        <label>Branch Name</label>
+        <input type="text" id="branchName" required>
+
+        <button type="button" onclick="prevStep(1)">Back</button>
+        <button type="button" onclick="nextStep(3)">Next</button>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step" id="step3">
+        <h3>Step 3: Set Password</h3>
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" required>
+
+        <button type="button" onclick="prevStep(2)">Back</button>
+        <button type="button" onclick="nextStep(4)">Next</button>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="step" id="step4">
+        <h3>Registration Completed!</h3>
+        <p>Your seller account has been successfully created.</p>
+        <a href="login.html" class="btn">Go to Login</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="scripts/signup.js"></script>
+</body>
+</html>
